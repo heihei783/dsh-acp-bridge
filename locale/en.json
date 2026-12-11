@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH ACP Bridge",
+    "description": "Expose DeepSeek Harness conversation history, workspaces, and agent execution over the Agent Client Protocol (ACP) so external models like Gemini and Codex can orchestrate dsh.",
+    "detail": "locale/README.en.md"
+  }
+}

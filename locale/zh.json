@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH ACP 桥接插件",
+    "description": "基于 Agent Client Protocol (ACP) 暴露 DeepSeek Harness (dsh) 的对话历史、工作区与任务执行能力，让本机 Gemini、Codex 等强模型作为大脑指挥 dsh 干活。",
+    "detail": "locale/README.zh.md"
+  }
+}

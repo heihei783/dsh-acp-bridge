@@ -1,0 +1,10 @@
+- insert:
+    - id: dsh-acp-bridge
+      name: 'dsh-acp-bridge'
+      config:
+        enabled: true
+        host: 127.0.0.1
+        port: 18095
+        preset: standard
+        defaultSandbox: workspace-write
+        approvalMode: bridge

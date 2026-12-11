@@ -1,0 +1,76 @@
+{
+  "name": "dsh-acp-bridge",
+  "version": "0.1.0",
+  "description": "Agent Client Protocol (ACP) bridge plugin for DeepSeek Harness (dsh). Exposes dsh conversation history, workspaces, and agent execution over ACP stdio & local bridge so external brains like Gemini and Codex can drive dsh.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "acp",
+    "agent-client-protocol",
+    "codex",
+    "gemini",
+    "cordis"
+  ],
+  "author": "dsh-acp-bridge contributors",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./public.d.ts",
+  "bin": {
+    "dsh-acp": "./bin/dsh-acp.js",
+    "dsh-acp-bridge": "./bin/dsh-acp.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./public.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "!dist/**/*.map",
+    "dsh-plugin.json",
+    "cordis.patch.yml",
+    "locale",
+    "public.d.ts",
+    "icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "^2.14.0",
+    "@deepseek-ai/schemastery": "^3.18.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.1 <5"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^4.0.5",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
