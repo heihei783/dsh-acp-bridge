@@ -1,6 +1,6 @@
 {
   "$schema": "https://dsh.community/schemas/dsh-plugin-0.15.json",
-  "id": "io.github.dsh-acp-bridge",
+  "id": "io.github.heihei783.dsh-acp-bridge",
   "name": "dsh-acp-bridge",
   "version": "0.1.0",
   "manifestVersion": "0.15",
@@ -11,5 +11,8 @@
     }
   },
   "subscriptions": [],
-  "license": "MIT"
+  "license": "MIT",
+  "source": {
+    "repository": "https://github.com/heihei783/dsh-acp-bridge"
+  }
 }

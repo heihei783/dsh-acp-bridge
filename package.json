@@ -12,8 +12,16 @@
     "gemini",
     "cordis"
   ],
-  "author": "dsh-acp-bridge contributors",
+  "author": "heihei783",
   "license": "MIT",
+  "homepage": "https://github.com/heihei783/dsh-acp-bridge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heihei783/dsh-acp-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/heihei783/dsh-acp-bridge/issues"
+  },
   "publishConfig": {
     "access": "public"
   },
