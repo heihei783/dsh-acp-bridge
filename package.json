@@ -53,6 +53,7 @@
     "public.d.ts",
     "icon.png",
     "README.md",
+    "README.zh-CN.md",
     "LICENSE"
   ],
   "dsh": {

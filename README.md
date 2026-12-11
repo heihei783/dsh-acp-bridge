@@ -1,5 +1,7 @@
 # dsh-acp-bridge
 
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 Agent Client Protocol (ACP) bridge plugin for **DeepSeek Harness (`dsh`)**.
 
 `dsh-acp-bridge` runs inside `dsh` as a standard Cordis plugin and exposes `dsh`'s **conversation history**, **workspaces**, and **agent execution** over the **Agent Client Protocol (ACP)** so external AI brains (such as Gemini, Codex, Zed, or custom ACP orchestrators) can inspect `dsh` sessions and drive `dsh` to execute coding tasks.
