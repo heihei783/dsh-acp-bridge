@@ -23,7 +23,7 @@ import type {
   WorkspaceSummary,
 } from './types.js'
 
-const PLUGIN_VERSION = '0.1.1'
+const PLUGIN_VERSION = '0.1.2'
 const DISCOVERY_FILENAME = 'dsh-acp-bridge.json'
 
 interface DshSessionHeader {

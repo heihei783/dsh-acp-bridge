@@ -2,7 +2,7 @@
   "$schema": "https://dsh.community/schemas/dsh-plugin-0.15.json",
   "id": "io.github.heihei783.dsh-acp-bridge",
   "name": "dsh-acp-bridge",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "manifestVersion": "0.15",
   "facets": {
     "host": {

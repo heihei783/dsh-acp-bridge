@@ -19,8 +19,5 @@ export interface Config {
 
 export declare const name: 'dsh-acp-bridge'
 export declare const Config: unknown
-export declare const inject: {
-  required: readonly ['agents', 'sessions', 'sessionPersistence']
-  optional: readonly ['agentPresets', 'llm', 'workspaceRegistry', 'sessionQuery', 'sessionTitle', 'tools', 'approval']
-}
+export declare const inject: readonly ['agents', 'sessions', 'sessionPersistence']
 export declare function apply(ctx: Context, config?: Config | Volatile<Config>): void

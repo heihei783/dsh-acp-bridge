@@ -5,10 +5,7 @@ import type { ApprovalMode, BridgeConfig, SandboxMode } from './types.js'
 
 export const name = 'dsh-acp-bridge'
 
-export const inject = {
-  required: ['agents', 'sessions', 'sessionPersistence'] as const,
-  optional: ['agentPresets', 'llm', 'workspaceRegistry', 'sessionQuery', 'sessionTitle', 'tools', 'approval'] as const,
-}
+export const inject = ['agents', 'sessions', 'sessionPersistence'] as const
 
 export interface Config {
   enabled?: boolean

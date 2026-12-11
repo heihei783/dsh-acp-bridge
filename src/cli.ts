@@ -61,7 +61,7 @@ export async function main(argv: readonly string[] = process.argv.slice(2)): Pro
     return
   }
   if (args.version) {
-    process.stdout.write('0.1.1\n')
+    process.stdout.write('0.1.2\n')
     return
   }
 

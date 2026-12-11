@@ -132,7 +132,7 @@ export function createAcpAgent(backend: DshBackend): acp.AgentApp {
         agentInfo: {
           name: 'dsh-acp-bridge',
           title: 'DeepSeek Harness (dsh)',
-          version: '0.1.1',
+          version: '0.1.2',
         },
       }
     })
