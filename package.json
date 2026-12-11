@@ -1,6 +1,6 @@
 {
   "name": "dsh-acp-bridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Agent Client Protocol (ACP) bridge plugin for DeepSeek Harness (dsh). Exposes dsh conversation history, workspaces, and agent execution over ACP stdio & local bridge so external brains like Gemini and Codex can drive dsh.",
   "keywords": [
     "dsh",
